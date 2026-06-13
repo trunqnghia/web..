@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiểm Tra Hiển Thị Tiếng Việt</title>
+  <!-- TODO: thêm CSS nội bộ hoặc liên kết css/style.css nếu đề yêu cầu -->
+</head>
+<body>
+  <!-- TODO 1: viết cấu trúc HTML chính -->
+  <h1>Thử nghiệm hiển thị ngôn ngữ tiếng Việt</h1>
+
+  <!-- TODO 2: bổ sung nội dung, bảng, danh sách hoặc form theo đề -->
+  <p>Nhờ có dòng mã định danh <strong>meta charset="UTF-8"</strong> ở phía trên phần head, đoạn văn bản này có thể hiển thị đầy đủ tất cả các ký tự tiếng Việt có dấu phức tạp như: <em>á, à, ả, ã, ạ, ă, ắ, ằ, ẳ, ẵ, ặ, â, ấ, ầ, ẩ, ẫ, ậ, đ, ê, ế, ề, ể, ễ, ệ, ô, ố, ồ, ổ, ỗ, ộ, ơ, ớ, ờ, ở, ỡ, ợ, ư, ứ, ừ, ử, ữ, ự</em> mà không hề bị lỗi font hay biến thành các ký tự ô vuông lạ.</p>
+
+  <!-- TODO 3: thêm script nếu đề yêu cầu tương tác -->
+
+</body>
+</html>
